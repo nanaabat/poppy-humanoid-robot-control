@@ -1,0 +1,6 @@
+# Verified together on Python 3.12.
+pypot==5.0.2
+poppy-humanoid==3.0.0
+matplotlib>=3.8
+numpy
+pillow
